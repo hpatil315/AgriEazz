@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>agriEazz WEBSITE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/fontawesome.min.css">
+    <style>
+        *{
+    padding: 0;
+    margin: 0;
+}
+
+.wrapper{
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    color: rgb(115, 238, 131);
+}
+
+#contact{
+    width: 80%;
+    height: 70%;
+    margin: 5% 10%;
+    box-shadow: 3px 3px 15px grey;
+    background: rgb(198, 252, 205);
+    
+}
+
+.con-box{
+    display: inline-block;
+}
+
+.info{
+    color: rgb(158, 132, 235);
+    height: 100%;
+    width: 39%;
+    background: rgb(198, 252, 205);
+}
+.con-form{
+    width: 60%;
+}
+.con{
+  padding: 5%;  
+}
+.con h2{
+    padding-top: 0;
+    margin-top: 0;
+}
+.info ul li{
+    list-style: none;
+    margin: 8% 0;
+}
+.social-media{
+    margin-top: 30%;
+}
+.social-media ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 5%;
+}
+.social-media ul li img{
+    width: 165%;
+    
+}
+
+h2, .form input, .form textarea, #sbmt-btn{
+    display: block;
+    border: none;
+    margin:5%;
+    width: 90%;
+    padding: 2%;
+}
+
+::placeholder{
+    color: rgb(88, 76, 119);
+}
+
+h2{
+    text-transform: uppercase;
+}
+.con-form h2{
+    color: rgb(88, 76, 119);
+}
+#sbmt-btn{
+    padding: 1em 10em ;
+    color: rgb(201, 192, 228);
+    width: 94%;
+    background: rgb(88, 76, 119);
+    /* margin-bottom: 20%; */
+}
+
+@media (max-width:1024px){
+    #contact{
+        width: 100%;
+        /* height: 70%; */
+        margin: 0;
+        background: none;
+    }
+    .info, .con-form{
+        /* display: inline-block; */
+        width: 100%;
+        height: 80%;
+        
+    }
+    .social-media{
+        margin-top: 10%;
+    }
+}
+ 
+    </style>
+</head>
+
+<body>
+<div class="header">
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <img src="images/logo.png" width="125px">
+            </div>
+            
+            <!------search bar------->
+            <div class="search-1">
+                <input type="text" name="box" placeholder="Search for product">
+                <a href="fruits_apple.html"class="btn-1">Search</a>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="">Products</a></li>
+                    <li><a href="aboutus_extra.html">About</a></li>
+                    <li><a href="contact_us.html">Contact</a></li>
+                    <li><a href="">Account</a></li>
+                </ul>
+            </nav>
+            <img src="images/cart.png" width="30px" hieght="30px" alt="">
+            <img src="images/menu.png" class="menu-icon">
+
+        </div>
+
+      
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Contract form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <div id="contact">
+            <div class="info con-box">
+                <div class="con">
+                    <h2>Contact Us</h2>
+                    <!-- .address>div>i+p -->
+                    <ul>
+                        <li><span><img src="icon/location.svg" alt=""></span> &nbsp &nbsp Pune, Maharashtra, India</li>
+                        <li><span><img src="icon/e-mail-envelope.svg" alt=""></span> &nbsp &nbsp agriEazz@gmail.com
+                        </li>
+                        <li><span><img src="icon/mobile-phone-design.svg" alt=""></span> &nbsp &nbsp Helpline No. 010101200
+                        </li>
+                        <li><span><img src="icon/more.svg" alt=""></span> &nbsp &nbsp To know more connect me</li>
+                    </ul>
+            
+                    <div class="social-media">
+                        <ul class = "icons">
+                            <li>
+                                <i class = "fa fa-twitter"></i>
+                            </li>
+                            <li>
+                                <i class = "fa fa-facebook"></i>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- <br>
+            <br>
+            <br>
+            <br>
+            <br> -->
+            <div class="con-form con-box">
+                <div class="con">
+                    <h2>Get in touch</h2>
+                    <form class="form">
+                        <input type="email" placeholder="ENTER YOUR EMAIL">
+                        <input type="text" placeholder="SUBJECT">
+                        <textarea type="text" placeholder="ENTER YOUR QUERY..........." id="message"></textarea>
+                        <input type="SUBMIT" value="SEND" id="sbmt-btn">
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+            <div class="footer-col-1">
+                <h3>Buy Now</h3>
+            </div>
+            <div class="footer-col-2">
+                <img src="images/logo.png" alt="">
+                <p>Our purpose is to efficiently make the Pleasure of fresh Farm Produce Available to Many by Benefiting both the Farmers and the Consumers.</p>
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li>Coupons</li>
+                    <li>Blog Post</li>
+                    <li>Return Policy</li>
+                    <li>Join Affiliate</li>
+                </ul>
+            </div>
+            <div class="footer-col-4">
+                <h3>Follow us</h3>
+                <ul>
+                    <li>Facebook</li>
+                    <li>Twitter</li>
+                    <li>Instagram</li>
+                    <li>Youtube</li>
+                </ul>
+            </div>
+            </div>
+            <hr>
+            <p class="copyright">Copyright 2022 - agriEazz</p>
+        </div>
+    </div>
+    
+</body>
+
+</html>  
+
+
